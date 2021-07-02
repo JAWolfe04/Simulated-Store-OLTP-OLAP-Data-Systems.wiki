@@ -2,6 +2,7 @@
 
 * [Requirements](#Requirements-Documentation)
 * [User Stories](#User-Stories-Documentation)
+* [Technologies](#Technologies)
 * [Data Flow](#Data-Flow-Documentation)
 * [Class](#Class-Documentation)
 * [Business API](#Business-API-Documentation)
@@ -53,9 +54,25 @@
 41. In order to review departments as a user, I can print departments to a screen.
 42. In order to review store locations as a user, I can print locations to a screen.
 
+## Technologies
+* Python 3.8
+* Pytest
+* FastAPI
+* PostgreSQL
+* Airflow
+* Docker
+* Hive
+* Spark
+
 ## Data Flow Documentation
+### Data Flow Diagram 0
+![Data Flow Diagram 0](https://raw.githubusercontent.com/JAWolfe04/Simulated-Store-OLTP-OLAP-Data-Systems/main/docs/Data_Flow_Diagram_0.png)
+
+### Data Flow Diagram 1
+![Data Flow Diagram 1](https://raw.githubusercontent.com/JAWolfe04/Simulated-Store-OLTP-OLAP-Data-Systems/main/docs/Data_Flow_Diagram_1.png)
 
 ## Class Documentation
+![System Class Diagram](https://raw.githubusercontent.com/JAWolfe04/Simulated-Store-OLTP-OLAP-Data-Systems/main/docs/Store_System_Class_Diagram.png)
 
 ## Business API Documentation
 
