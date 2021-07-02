@@ -1,8 +1,21 @@
 # Business API Documentation
+
+* [Jobs](#Jobs)
+
 ## Jobs
+
+* [List All Jobs](#List-All-Jobs)
+* [Retrieve a Job](#Retrieve-a-Job)
+* [Create a Job](#Create-a-Job)
+* [Alter a Job](#Alter-a-Job)
+* [Delete a Job](#Delete-a-Job)
+
 This object represents the jobs within the system as it pertains to a type of job with its associated title, department and salary range.
 ### List All Jobs
 List jobs within the system
+```
+GET /v1/jobs
+```
 
 **Parameters**
 <table>
@@ -109,6 +122,46 @@ List jobs within the system
 </table>
 
 ### Retrieve a Job
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+  </tbody>
+</table>
+
 ### Create a Job
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+  </tbody>
+</table>
+
 ### Alter a Job
+<table>
+  <thead>
+    <tr>
+      <th>Name</th>
+      <th>Type</th>
+      <th>Description</th>
+    </tr>
+  </thead>
+  <tbody>
+  </tbody>
+</table>
+
 ### Delete a Job
+Delete a job within the system by providing the job id
+```
+DELETE /v1/jobs/{id}
+```
