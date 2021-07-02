@@ -5,6 +5,7 @@
 * [Technologies](#Technologies)
 * [Data Flow](#Data-Flow-Documentation)
 * [Class](#Class-Documentation)
+* [API Design Goals](#API-Design-Goals)
 * [Business API](#Business-API-Documentation)
 * [Analytic API](#Analytic-API-Documentation)
 
@@ -73,6 +74,23 @@
 
 ## Class Documentation
 ![System Class Diagram](https://raw.githubusercontent.com/JAWolfe04/Simulated-Store-OLTP-OLAP-Data-Systems/main/docs/Store_System_Class_Diagram.png)
+
+## API Design Goals
+* Explorable via a browser address bar
+* Requests by https will fail due to the cost of SSL certificate
+* Simple, intuitive and consistent
+* Flexible enough to meet all needs for applications
+* Use GET, POST, PUT and DELETE to enable CRUD operations
+* Use plural, snake_case end-point names
+* Good, easily accessible documentation with examples of complete request/response cycles
+* Major version in the URL, e.g "v1"
+* Minor version a custom HTTP request header
+* Use result filtering, sorting, searching and aliases for common queries
+* Select the result fields returned
+* Create and update responses should include the altered resource
+* Return json responses only with pretty print and avoid wrapping in envelopes
+* Rate limit requests with authentication
+* Descriptive error messages with meaningful status codes
 
 ## Business API Documentation
 
