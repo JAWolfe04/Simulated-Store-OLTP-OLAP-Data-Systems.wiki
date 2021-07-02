@@ -19,6 +19,9 @@
 ## Departments
 
 ## Employees
+* [List All Employees](#List-All-Employees)
+
+### List All Employees
 
 ## Inventories
 
@@ -168,6 +171,7 @@ GET /v1/jobs
 </table>
 
 ### Alter a Job
+**Parameters**
 <table>
   <thead>
     <tr>
