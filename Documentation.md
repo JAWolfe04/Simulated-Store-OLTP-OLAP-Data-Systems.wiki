@@ -93,5 +93,119 @@
 * Descriptive error messages with meaningful status codes
 
 ## Business API Documentation
+### Jobs
+This object represents the jobs within the system as it pertains to a type of job with its associated title, department and salary range.
+#### List All Jobs
+List jobs within the system
+
+**Parameters**
+| Name | Type | Description |
+| --- | --- | --- |
+| `title` | string | Returns all jobs with titles containing the matching search phrase or phrases |
+| `department_id` | integer | Returns all jobs from matching department ids |
+| `min_salary` | integer | Returns all jobs with at least the specified minimum salary. Using a unary negative character before the salary implies returning all jobs with at most the specified minimum salary. |
+| `max_salary` | integer | Returns all jobs with at least the specified maximum salary. Using a unary negative character before the salary implies returning all jobs with at most the specified maximum salary. |
+| `include` | string | Limits returned data to only contain specified fields: id, title, department, min_salary or max_salary |
+| `exclude` | string | Excludes fields of specified data: id, title, department, min_salary or max_salary |
+| `sort` | string | Sorts the results based on either id, title, department id, minimum salary or maximum salary with job id being the default sort criteria. Using a unary negative character before the field implies a descending order otherwise it will be an ascending order |
+
+<details>
+<summary>Title Example</summary>
+
+Request
+```html
+/v1/jobs?title=Janitor
+```
+Response
+```json
+[
+  {
+    "job_id": 4,
+    "department_id": 1,
+    "title": "Janitor",
+    "min_salary": 24000,
+    "max_salary": 42000
+  }
+]
+```
+</details>
+
+<details>
+<summary>Department_id Example</summary>
+
+Request
+```html
+```
+Response
+```json
+```
+
+</details>
+
+<details>
+<summary>Min_salary Example</summary>
+
+Request
+```html
+```
+Response
+```json
+```
+
+</details>
+
+<details>
+<summary>Max_salary Example</summary>
+
+Request
+```html
+```
+Response
+```json
+```
+
+</details>
+
+<details>
+<summary>Include Example</summary>
+
+Request
+```html
+```
+Response
+```json
+```
+
+</details>
+
+<details>
+<summary>Exclude Example</summary>
+
+Request
+```html
+```
+Response
+```json
+```
+
+</details>
+
+<details>
+<summary>Sort Example</summary>
+
+Request
+```html
+```
+Response
+```json
+```
+
+</details>
+
+#### Retrieve a Job
+#### Create a Job
+#### Alter a Job
+#### Delete a Job
+
 
 ## Analytic API Documentation
