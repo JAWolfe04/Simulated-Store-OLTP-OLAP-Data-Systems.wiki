@@ -1,6 +1,26 @@
 # Business API Documentation
 
+* [Advertisements](#Advertisements)
+* [Deals](#Deals)
+* [Departments](#Departments)
+* [Employees](#Employees)
+* [Inventories](#Inventories)
 * [Jobs](#Jobs)
+* [Payments](#Payments)
+* [Positions](#Positions)
+* [Products](#Products)
+* [Shelves](#Shelves)
+* [Stores](#Stores)
+
+## Advertisements
+
+## Deals
+
+## Departments
+
+## Employees
+
+## Inventories
 
 ## Jobs
 
@@ -165,3 +185,13 @@ Delete a job within the system by providing the job id
 ```
 DELETE /v1/jobs/{id}
 ```
+
+## Payments
+
+## Positions
+
+## Products
+
+## Shelves
+
+## Stores
