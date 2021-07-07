@@ -1,5 +1,7 @@
 # Documentation
 
+This project is still in development. Documentation will be posted here when they become available.
+
 * [Requirements](#Requirements-Documentation)
 * [User Stories](#User-Stories-Documentation)
 * [Technologies](#Technologies)
