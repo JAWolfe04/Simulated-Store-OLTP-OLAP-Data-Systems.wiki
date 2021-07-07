@@ -1,243 +1,258 @@
-# Business API Documentation
+<!-- Using HTML exclusively instead of markup because markup is difficult to edit with HTML elements -->
+<h1>Business API Documentation</h1>
 
-* [Advertisements](#Advertisements)
-* [Deals](#Deals)
-* [Departments](#Departments)
-* [Employees](#Employees)
-* [Inventories](#Inventories)
-* [Jobs](#Jobs)
-* [Payments](#Payments)
-* [Positions](#Positions)
-* [Products](#Products)
-* [Shelves](#Shelves)
-* [Stores](#Stores)
+<ul>
+	<li><a href="#Introduction">Introduction</a></li>
+	<li><a href="#Authentication">Authentication</a></li>
+	<li><a href="#Advertisements">Advertisements</a></li>
+	<li><a href="#Deals">Deals</a></li>
+	<li><a href="#Departments">Departments</a></li>
+	<li><a href="#Employees">Employees</a></li>
+	<li><a href="#Inventories">Inventories</a></li>
+	<li><a href="#Jobs">Jobs</a></li>
+	<li><a href="#Login">Login</a></li>
+	<li><a href="#Payments">Payments</a></li>
+	<li><a href="#Positions">Positions</a></li>
+	<li><a href="#Products">Products</a></li>
+	<li><a href="#Shelves">Shelves</a></li>
+	<li><a href="#Stores">Stores</a></li>
+	<li><a href="#Users">Users</a></li>
+</ul>
 
-## Advertisements
+<h2>Introduction</h2>
 
-## Deals
+<h2>Authentication</h2>
 
-## Departments
+<p>The Business API uses OAuth2 with password grant type to maintain user authentication. This will require the creation of a user account with a username and password. You can then login with your account to recieve a limited-time renewable JWT token that is then used with each API endpoint. To begin authentication, a user must first create a user account described in the <a href="#Create-User">Create User</a> section. Then the user can login, described in the <a href="">Login</a> section, to recieve a token. This token is required for authentication with all other endpoints. The token is passed in the Authorization header: </p>
 
-## Employees
-* [List All Employees](#List-All-Employees)
+<code>Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob21lcGFnZSI6Imh0dHBzOi8vemFwaWVyLmNvbS9kZXZlbG9wZXIvIiwidGFnbGluZSI6IlphcGllciBtYWtlcyB5b3UgaGFwcGllciIsIm1lc3NhZ2UiOiJHb29kIGpvYiEgWW91J3JlIGEgbWFzdGVyIGRlY29kZXIhIPCfkY8ifQ.qti9DKAJhwoTzu511CbVJ0g2cuSGbcIILjOiQ7yXp_E</code>
 
-### List All Employees
+<h2>Advertisements</h2>
 
-## Inventories
+<h2>Deals</h2>
 
-## Jobs
+<h2>Departments</h2>
 
-* [List All Jobs](#List-All-Jobs)
-* [Retrieve a Job](#Retrieve-a-Job)
-* [Create a Job](#Create-a-Job)
-* [Alter a Job](#Alter-a-Job)
-* [Delete a Job](#Delete-a-Job)
+<h2>Employees</h2>
+<ul>
+	<li><a href="#List-All-Employees">List All Employees</a></li>
+</ul>
 
-This object represents the jobs within the system as it pertains to a type of job with its associated title, department and salary range.
+<h3>List All Employees</h3>
 
-### List All Jobs
-List all jobs within the system
-```
-GET /v1/jobs
-```
+<h2>Inventories</h2>
 
-**Parameters**
+<h2>Jobs</h2>
+
+<ul>
+	<li><a href="#List-All-Jobs">List All Jobs</a></li>
+	<li><a href="#Retrieve-a-Job">Retrieve a Job</a></li>
+	<li><a href="#Create-a-Job">Create a Job</a></li>
+	<li><a href="#Alter-a-Job">Alter a Job</a></li>
+	<li><a href="#Delete-a-Job">Delete a Job</a></li>
+</ul>
+
+<p>This object represents the jobs within the system as it pertains to a type of job with its associated title, department and salary range.</p>
+
+<h3>List All Jobs</h3>
+<p>List all jobs within the system</p>
+<code>GET /v1/jobs</code>
+
+<b>Parameters</b>
 <table>
   <thead>
-    <tr>
-      <th>Name</th>
-      <th>Type</th>
-      <th>Description</th>
-    </tr>
+	<tr>
+	  <th>Name</th>
+	  <th>Type</th>
+	  <th>Description</th>
+	</tr>
   </thead>
   <tbody>
-    <tr>
-      <td><code>title</code></td>
-      <td>string</td>
-      <td><p>Returns all jobs with titles containing the matching search phrase or phrases
-        <details><summary>Example</summary>
-          Request: <code>/v1/jobs?title=Janitor</code><br>
-          Response:
+	<tr>
+	  <td><code>title</code></td>
+	  <td>string</td>
+	  <td><p>Returns all jobs with titles containing the matching search phrase or phrases
+		<details><summary>Example</summary>
+		  Request: <code>/v1/jobs?title=Janitor</code><br>
+		  Response:
 <pre><code>[
   {
-    "job_id": 4,
-    "department_id": 1,
-    "title": "Janitor",
-    "min_salary": 24000,
-    "max_salary": 42000
+	"job_id": 4,
+	"department_id": 1,
+	"title": "Janitor",
+	"min_salary": 24000,
+	"max_salary": 42000
   }
 ]</code></pre>
-        </details></p>
-      </td>
-    </tr>
-    <tr>
-      <td><code>department_id</code></td>
-      <td>integer</td>
-      <td><p>Returns all jobs from matching department ids
-        <details><summary>Example</summary>
-          Request: <code>/v1/jobs?</code><br>
-          Response:
+		</details></p>
+	  </td>
+	</tr>
+	<tr>
+	  <td><code>department_id</code></td>
+	  <td>integer</td>
+	  <td><p>Returns all jobs from matching department ids
+		<details><summary>Example</summary>
+		  Request: <code>/v1/jobs?</code><br>
+		  Response:
 <pre><code>
 </code></pre>
-        </details></p>
-      </td>
-    </tr>
-    <tr>
-      <td><code>min_salary</code></td>
-      <td>integer</td>
-      <td><p>Returns all jobs with at least the specified minimum salary. Using a unary negative character before the salary implies returning all jobs with at most the specified minimum salary.
-        <details><summary>Example</summary>
-          Request: <code>/v1/jobs?</code><br>
-          Response:
+		</details></p>
+	  </td>
+	</tr>
+	<tr>
+	  <td><code>min_salary</code></td>
+	  <td>integer</td>
+	  <td><p>Returns all jobs with at least the specified minimum salary. Using a unary negative character before the salary implies returning all jobs with at most the specified minimum salary.
+		<details><summary>Example</summary>
+		  Request: <code>/v1/jobs?</code><br>
+		  Response:
 <pre><code>
 </code></pre>
-        </details></p>
-      </td>
-    </tr>
-    <tr>
-      <td><code>max_salary</code></td>
-      <td>integer</td>
-      <td><p>Returns all jobs with at least the specified maximum salary. Using a unary negative character before the salary implies returning all jobs with at most the specified maximum salary.
-        <details><summary>Example</summary>
-          Request: <code>/v1/jobs?</code><br>
-          Response:
+		</details></p>
+	  </td>
+	</tr>
+	<tr>
+	  <td><code>max_salary</code></td>
+	  <td>integer</td>
+	  <td><p>Returns all jobs with at least the specified maximum salary. Using a unary negative character before the salary implies returning all jobs with at most the specified maximum salary.
+		<details><summary>Example</summary>
+		  Request: <code>/v1/jobs?</code><br>
+		  Response:
 <pre><code>
 </code></pre>
-        </details></p>
-      </td>
-    </tr>
-    <tr>
-      <td><code>include</code></td>
-      <td>string</td>
-      <td><p>Limits returned data to only contain specified fields: id, title, department, min_salary or max_salary
-        <details><summary>Example</summary>
-          Request: <code>/v1/jobs?</code><br>
-          Response:
+		</details></p>
+	  </td>
+	</tr>
+	<tr>
+	  <td><code>include</code></td>
+	  <td>string</td>
+	  <td><p>Limits returned data to only contain specified fields: id, title, department, min_salary or max_salary
+		<details><summary>Example</summary>
+		  Request: <code>/v1/jobs?</code><br>
+		  Response:
 <pre><code>
 </code></pre>
-        </details></p>
-      </td>
-    </tr>
-    <tr>
-      <td><code>exclude</code></td>
-      <td>string</td>
-      <td><p>Excludes fields of specified data: id, title, department, min_salary or max_salary
-        <details><summary>Example</summary>
-          Request: <code>/v1/jobs?</code><br>
-          Response:
+		</details></p>
+	  </td>
+	</tr>
+	<tr>
+	  <td><code>exclude</code></td>
+	  <td>string</td>
+	  <td><p>Excludes fields of specified data: id, title, department, min_salary or max_salary
+		<details><summary>Example</summary>
+		  Request: <code>/v1/jobs?</code><br>
+		  Response:
 <pre><code>
 </code></pre>
-        </details></p>
-      </td>
-    </tr>
-    <tr>
-      <td><code>sort</code></td>
-      <td>string</td>
-      <td><p>Sorts the results based on either id, title, department id, minimum salary or maximum salary with job id being the default sort criteria. Using a unary negative character before the field implies a descending order otherwise it will be an ascending order
-        <details><summary>Example</summary>
-          Request: <code>/v1/jobs?</code><br>
-          Response:
+		</details></p>
+	  </td>
+	</tr>
+	<tr>
+	  <td><code>sort</code></td>
+	  <td>string</td>
+	  <td><p>Sorts the results based on either id, title, department id, minimum salary or maximum salary with job id being the default sort criteria. Using a unary negative character before the field implies a descending order otherwise it will be an ascending order
+		<details><summary>Example</summary>
+		  Request: <code>/v1/jobs?</code><br>
+		  Response:
 <pre><code>
 </code></pre>
-        </details></p>
-      </td>
-    </tr>
+		</details></p>
+	  </td>
+	</tr>
   </tbody>
 </table>
 
-### Retrieve a Job
-Returns job data about a specific job given the job id
-```
-GET /v1/jobs/{id}
-```
+<h3>Retrieve a Job</h3>
+<p>Returns job data about a specific job given the job id</p>
+<code>GET /v1/jobs/{id}</code>
 
-**Parameters**
+<b>Parameters</b>
 <table>
   <thead>
-    <tr>
-      <th>Name</th>
-      <th>Type</th>
-      <th>Description</th>
-    </tr>
+	<tr>
+	  <th>Name</th>
+	  <th>Type</th>
+	  <th>Description</th>
+	</tr>
   </thead>
   <tbody>
-    <tr>
-      <td><code>include</code></td>
-      <td>string</td>
-      <td><p>Limits returned data to only contain specified fields: id, title, department, min_salary or max_salary
-        <details><summary>Example</summary>
-          Request: <code>/v1/jobs?</code><br>
-          Response:
+	<tr>
+	  <td><code>include</code></td>
+	  <td>string</td>
+	  <td><p>Limits returned data to only contain specified fields: id, title, department, min_salary or max_salary
+		<details><summary>Example</summary>
+		  Request: <code>/v1/jobs?</code><br>
+		  Response:
 <pre><code>
 </code></pre>
-        </details></p>
-      </td>
-    </tr>
-    <tr>
-      <td><code>exclude</code></td>
-      <td>string</td>
-      <td><p>Excludes fields of specified data: id, title, department, min_salary or max_salary
-        <details><summary>Example</summary>
-          Request: <code>/v1/jobs?</code><br>
-          Response:
+		</details></p>
+	  </td>
+	</tr>
+	<tr>
+	  <td><code>exclude</code></td>
+	  <td>string</td>
+	  <td><p>Excludes fields of specified data: id, title, department, min_salary or max_salary
+		<details><summary>Example</summary>
+		  Request: <code>/v1/jobs?</code><br>
+		  Response:
 <pre><code>
 </code></pre>
-        </details></p>
-      </td>
-    </tr>
+		</details></p>
+	  </td>
+	</tr>
   </tbody>
 </table>
 
-### Create a Job
-Creates a job within the system with provided title, department id, minimum salary and maximum salary.
-```
-POST /v1/jobs
-```
+<h3>Create a Job</h3>
+<p>Creates a job within the system with provided title, department id, minimum salary and maximum salary.</p>
+<code>POST /v1/jobs</code>
 
-**Parameters**
+<b>Parameters</b>
 <table>
   <thead>
-    <tr>
-      <th>Name</th>
-      <th>Type</th>
-      <th>Description</th>
-    </tr>
+	<tr>
+	  <th>Name</th>
+	  <th>Type</th>
+	  <th>Description</th>
+	</tr>
   </thead>
   <tbody>
   </tbody>
 </table>
 
-### Alter a Job
-Updates data for a job in the system with the indicated job id and the provided updates to either title, department id, minimum salary or maximum salary.
-```
-PUT /v1/jobs/{id}
-```
+<h3>Alter a Job</h3>
+<p>Updates data for a job in the system with the indicated job id and the provided updates to either title, department id, minimum salary or maximum salary.</p>
+<code>PUT /v1/jobs/{id}</code>
 
-**Parameters**
+<b>Parameters</b>
 <table>
   <thead>
-    <tr>
-      <th>Name</th>
-      <th>Type</th>
-      <th>Description</th>
-    </tr>
+	<tr>
+	  <th>Name</th>
+	  <th>Type</th>
+	  <th>Description</th>
+	</tr>
   </thead>
   <tbody>
   </tbody>
 </table>
 
-### Delete a Job
-Delete a job within the system by providing the job id
-```
-DELETE /v1/jobs/{id}
-```
+<h3>Delete a Job</h3>
+<p>Delete a job within the system by providing the job id</p>
+<code>DELETE /v1/jobs/{id}</code>
 
-## Payments
+<h2>Login
 
-## Positions
+<h2>Payments</h2>
 
-## Products
+<h2>Positions</h2>
 
-## Shelves
+<h2>Products</h2>
 
-## Stores
+<h2>Shelves</h2>
+
+<h2>Stores</h2>
+
+<h2>Users</h2>
+
+<h3>Create User</h3>
