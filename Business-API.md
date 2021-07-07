@@ -23,7 +23,7 @@
 
 <h2>Authentication</h2>
 
-<p>The Business API uses OAuth2 with password grant type to maintain user authentication. This will require the creation of a user account with a username and password. You can then login with your account to recieve a limited-time renewable JWT token that is then used with each API endpoint. To begin authentication, a user must first create a user account described in the <a href="#Create-User">Create User</a> section. Then the user can login, described in the <a href="">Login</a> section, to recieve a token. This token is required for authentication with all other endpoints. The token is passed in the Authorization header: </p>
+<p>The Business API uses OAuth2 with password grant type to maintain user authentication. This will require the creation of a user account with a username and password. You can then login with your account to recieve a limited-time renewable JWT token that is then used with each API endpoint. To begin authentication, a user must first create a user account described in the <a href="#Create-User">Create User</a> section. Then the user can login, described in the <a href="#Login">Login</a> section, to recieve a token. This token is required for authentication with all other endpoints. The token is passed in the Authorization header: </p>
 
 <code>Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob21lcGFnZSI6Imh0dHBzOi8vemFwaWVyLmNvbS9kZXZlbG9wZXIvIiwidGFnbGluZSI6IlphcGllciBtYWtlcyB5b3UgaGFwcGllciIsIm1lc3NhZ2UiOiJHb29kIGpvYiEgWW91J3JlIGEgbWFzdGVyIGRlY29kZXIhIPCfkY8ifQ.qti9DKAJhwoTzu511CbVJ0g2cuSGbcIILjOiQ7yXp_E</code>
 
