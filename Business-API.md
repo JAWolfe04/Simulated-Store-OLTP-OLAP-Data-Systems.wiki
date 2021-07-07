@@ -241,7 +241,7 @@
 <p>Delete a job within the system by providing the job id</p>
 <code>DELETE /v1/jobs/{id}</code>
 
-<h2>Login
+<h2>Login</h2>
 
 <h2>Payments</h2>
 
