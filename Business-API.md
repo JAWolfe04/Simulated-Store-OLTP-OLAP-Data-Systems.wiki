@@ -1,6 +1,6 @@
 <!-- Using HTML exclusively instead of markup because markup is difficult to edit with HTML elements -->
 <h1>Business API Documentation</h1>
-
+<p>This project is still in development. API instructions will be posted here when they become available.</p>
 <ul>
 	<li><a href="#Introduction">Introduction</a></li>
 	<li><a href="#Authentication">Authentication</a></li>
