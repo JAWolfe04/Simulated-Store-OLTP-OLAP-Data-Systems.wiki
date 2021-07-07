@@ -74,7 +74,7 @@
 	<tr>
 	  <td><code>title</code></td>
 	  <td>string</td>
-	  <td>path</td>
+	  <td>query</td>
 	  <td><p>Returns all jobs with titles containing the matching search phrase or phrases
 		<details><summary>Example</summary>
 		  Request: <code>/v1/jobs?title=Janitor</code><br>
@@ -94,7 +94,7 @@
 	<tr>
 	  <td><code>department_id</code></td>
 	  <td>integer</td>
-	  <td>path</td>
+	  <td>query</td>
 	  <td><p>Returns all jobs from matching department ids
 		<details><summary>Example</summary>
 		  Request: <code>/v1/jobs?</code><br>
@@ -107,7 +107,7 @@
 	<tr>
 	  <td><code>min_salary</code></td>
 	  <td>integer</td>
-	  <td>path</td>
+	  <td>query</td>
 	  <td><p>Returns all jobs with at least the specified minimum salary. Using a unary negative character before the salary implies returning all jobs with at most the specified minimum salary.
 		<details><summary>Example</summary>
 		  Request: <code>/v1/jobs?</code><br>
@@ -120,7 +120,7 @@
 	<tr>
 	  <td><code>max_salary</code></td>
 	  <td>integer</td>
-	  <td>path</td>
+	  <td>query</td>
 	  <td><p>Returns all jobs with at least the specified maximum salary. Using a unary negative character before the salary implies returning all jobs with at most the specified maximum salary.
 		<details><summary>Example</summary>
 		  Request: <code>/v1/jobs?</code><br>
@@ -133,7 +133,7 @@
 	<tr>
 	  <td><code>include</code></td>
 	  <td>string</td>
-	  <td>path</td>
+	  <td>query</td>
 	  <td><p>Limits returned data to only contain specified fields: id, title, department, min_salary or max_salary
 		<details><summary>Example</summary>
 		  Request: <code>/v1/jobs?</code><br>
@@ -146,7 +146,7 @@
 	<tr>
 	  <td><code>exclude</code></td>
 	  <td>string</td>
-	  <td>path</td>
+	  <td>query</td>
 	  <td><p>Excludes fields of specified data: id, title, department, min_salary or max_salary
 		<details><summary>Example</summary>
 		  Request: <code>/v1/jobs?</code><br>
@@ -159,7 +159,7 @@
 	<tr>
 	  <td><code>sort</code></td>
 	  <td>string</td>
-	  <td>path</td>
+	  <td>query</td>
 	  <td><p>Sorts the results based on either id, title, department id, minimum salary or maximum salary with job id being the default sort criteria. Using a unary negative character before the field implies a descending order otherwise it will be an ascending order
 		<details><summary>Example</summary>
 		  Request: <code>/v1/jobs?</code><br>
@@ -190,7 +190,7 @@
 	<tr>
 	  <td><code>include</code></td>
 	  <td>string</td>
-	  <td>path</td>
+	  <td>query</td>
 	  <td><p>Limits returned data to only contain specified fields: id, title, department, min_salary or max_salary
 		<details><summary>Example</summary>
 		  Request: <code>/v1/jobs?</code><br>
@@ -203,7 +203,7 @@
 	<tr>
 	  <td><code>exclude</code></td>
 	  <td>string</td>
-	  <td>path</td>
+	  <td>query</td>
 	  <td><p>Excludes fields of specified data: id, title, department, min_salary or max_salary
 		<details><summary>Example</summary>
 		  Request: <code>/v1/jobs?</code><br>
