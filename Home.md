@@ -1,4 +1,7 @@
 # **Simulate Store Data Systems Project**
+
+This project is still in development. Various part of this wiki will be posted when they become available.
+
 Simulated superstore chain data system with simulated data, data warehousing and reporting.
 
 # **Table Of Contents**
